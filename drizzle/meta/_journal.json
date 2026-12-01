@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795853802417,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795853802417,
+      "tag": "0002_credit_card_manager_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795854652742,
+      "tag": "0003_card_first6_and_multiple_apple_pay_numbers",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795859044652,
+      "tag": "0004_offer_registration_reference",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795859920270,
+      "tag": "0005_offer_shared_pools",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795860076994,
+      "tag": "0006_transaction_owner_and_split",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795867999095,
+      "tag": "0007_transaction_claim_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1795871906950,
+      "tag": "0008_statement_date_and_check_reminder",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1795873575769,
+      "tag": "0009_statement_actual_rewards",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1795875585807,
+      "tag": "0010_transaction_statement_link",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1795877656068,
+      "tag": "0011_transaction_foreign_currency_amount",
+      "breakpoints": true
+    }
+  ]
+}
